@@ -4,4 +4,4 @@ Design-only demo of the Mostakbal Watan Python courses platform landing page and
 
 Live: https://ahmedaborashed.github.io/Mostakbal-Watan-Courses-demo/
 
-Built by Ahmed Abo Rashed and م / إبراهيم الششتاوي.
+Built by Ahmed Abo Rashed.
