@@ -1,0 +1,4 @@
+.demo-banner{position:sticky;top:0;z-index:99999;background:#facc15;color:#1a1a1a;text-align:center;font:700 13px Cairo,sans-serif;padding:6px}
+#login:target,#contactModal:target{opacity:1;visibility:visible}
+#login:target .login-modal-card,#contactModal:target .contact-modal-card{transform:none}
+a.landing-login-btn{text-decoration:none}

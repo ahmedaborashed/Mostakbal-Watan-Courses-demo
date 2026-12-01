@@ -1,62 +1,485 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="green">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مستقبل وطن | منصة الكورسات (Demo)</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121519">
+  <title>حزب مستقبل وطن | أمانة أول المحلة الكبرى</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Modular Design System Styles -->
+  <link rel="stylesheet" href="src/styles/variables.css">
+  <link rel="stylesheet" href="src/styles/reset.css">
+  <link rel="stylesheet" href="src/styles/globals.css">
+  <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/layouts.css">
+  <link rel="stylesheet" href="src/styles/utilities.css">
+  <link rel="stylesheet" href="src/styles/landing.css">
+  <link rel="stylesheet" href="src/styles/demo.css">
 </head>
+
 <body>
-<div class="demo-banner">Design-only demo · Sample content, nothing here is functional</div>
-<header class="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="#home"><span class="emblem"></span><span>مستقبل وطن<small>منصة الكورسات</small></span></a>
-    <nav>
-      <a href="#home">الرئيسية</a>
-      <a href="#courses">الكورسات</a>
-      <a href="#about">عن المنصة</a>
+  <div class="demo-banner">Design-only demo. Nothing here is functional.</div>
+
+  <!-- ============================================================
+       TOP NAVBAR
+       ============================================================ -->
+  <header class="landing-navbar">
+    <a class="landing-brand" href="#home" aria-label="حزب مستقبل وطن - أول المحلة الكبرى">
+      <div class="landing-brand-logo">
+        <img src="assets/images/logo.jpeg" alt="شعار حزب مستقبل وطن">
+      </div>
+      <div class="landing-brand-title">
+        حزب مستقبل وطن
+        <span>أمانة أول المحلة الكبرى</span>
+      </div>
+    </a>
+
+    <nav class="landing-nav-links" aria-label="روابط المنصة">
+      <a href="#home">⌂ الرئيسية</a>
+      <a href="#about">عن الحزب</a>
+      <a href="#course">الدورة التعليمية</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
-    <span class="search" aria-hidden="true">&#9906;</span>
-    <span class="btn small">تسجيل الدخول</span>
+
+    <a href="#login" class="landing-login-btn"   aria-label="تسجيل الدخول إلى المنصة">
+      <span>🔐</span>
+      <span>تسجيل الدخول</span>
+    </a>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+
+        <div class="eyebrow-badge">
+          <span>🏛️</span>
+          <span>حزب مستقبل وطن • أمانة شباب أول المحلة الكبرى</span>
+        </div>
+
+        <div class="python-badge">
+          <span>🐍 Python Programming</span>
+          <span>• دورة تعليمية مجانية شاملة</span>
+        </div>
+
+        <h1>
+          <span class="gold">تعليم</span>
+          <span> يفتح </span>
+          <span class="green">المستقبل</span>
+        </h1>
+
+        <p>
+          المنصة التعليمية الرقمية الرسمية لأمانة شباب أول المحلة الكبرى.
+          رحلة تعلم تفاعلية تبدأ معك من الصفر وحتى احتراف البرمجة وبناء المشاريع الحقيقية.
+        </p>
+
+        <!-- Hero CTA Button -->
+        <div class="hero-actions" style="margin-top: 1.75rem; margin-bottom: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="#login" class="landing-login-btn"   style="padding: 0.9rem 2.2rem; font-size: 1.1rem; border-radius: 9999px; box-shadow: 0 6px 24px rgba(16, 185, 129, 0.45); cursor: pointer;" aria-label="الدخول إلى المنصة التعليمية">
+            <span>🔐</span>
+            <span>الدخول إلى المنصة التعليمية</span>
+          </a>
+        </div>
+
+        <!-- قيادات الإشراف -->
+        <div class="supervision-section">
+          <div class="supervision-title">
+            <span>⭐</span>
+            <span>تحت رعاية وإشراف</span>
+            <span>⭐</span>
+          </div>
+
+          <div class="supervision-cards">
+            <div class="supervisor-card">
+              <div class="supervisor-name">مهندس / أحمد الجرواني</div>
+              <div class="supervisor-role">أمين الحزب بمحافظة الغربية</div>
+            </div>
+
+            <div class="supervisor-card">
+              <div class="supervisor-name">محاسب / عبدالرحمن النموري</div>
+              <div class="supervisor-role">أمين أول المحلة الكبرى</div>
+            </div>
+
+            <div class="supervisor-card">
+              <div class="supervisor-name">أستاذ / محمد الشواف</div>
+              <div class="supervisor-role">أمين تنظيم أول المحلة الكبرى</div>
+            </div>
+
+            <div class="supervisor-card">
+              <div class="supervisor-name">محاسب / أيمن وليد</div>
+              <div class="supervisor-role">أمين شباب أول المحلة الكبرى</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FLOATING STATS STRIP
+         ============================================================ -->
+    <section class="landing-stats-wrap container" aria-label="إحصائيات المنصة">
+      <div class="landing-stats-grid">
+        <div class="landing-stat-item">
+          <strong>مجاني 100%</strong>
+          <span>مبادرة شبابية غير ربحية</span>
+        </div>
+        <div class="landing-stat-item">
+          <strong>Python</strong>
+          <span>لغة البرمجة الأكثر طلباً</span>
+        </div>
+        <div class="landing-stat-item">
+          <strong>محتوى تفاعلي</strong>
+          <span>محاضرات واختبارات دورية</span>
+        </div>
+        <div class="landing-stat-item">
+          <strong>متابعة شخصية</strong>
+          <span>حضور وغياب وواجبات عملية</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURES SECTION
+         ============================================================ -->
+    <section class="landing-section container" aria-label="مميزات المنصة">
+      <div class="landing-section-head">
+        <span class="mini-tag">ماذا ستجد في المنصة؟</span>
+        <h2>تجربة تعليمية برمجية متكاملة</h2>
+        <p>
+          نظام إدارة تعلم حديث (LMS) يوفر للطلاب والمحاضرين بيئة رقمية سلسة،
+          تجمع بين المحاضرات المسجلة، التكليفات التطبيقية، والاختبارات التفاعلية الآمنة.
+        </p>
+      </div>
+
+      <div class="landing-features-grid">
+        <article class="landing-feature-card">
+          <div class="feature-icon-box">🐍</div>
+          <h3>مسار Python الكامل</h3>
+          <p>منهج تطبيقي عملي مقسم إلى 3 مستويات يغطي جميع المهارات البرمجية المطلوبة في سوق العمل:</p>
+
+          <div class="level-badge">
+            <strong>المستوى الأول:</strong> أساسيات البرمجة، حل المشكلات، البرمجة كائنية التوجه (OOP)، وبناء مشاريع
+            حقيقية.
+          </div>
+          <div class="level-badge">
+            <strong>المستوى الثاني:</strong> تصميم واجهات سطح المكتب باستخدام Tkinter وربطها بقواعد بيانات SQLite.
+          </div>
+          <div class="level-badge">
+            <strong>المستوى الثالث:</strong> Python للشبكات والأمن السيبراني، Socket Programming، APIs وفاحص المنافذ.
+          </div>
+        </article>
+
+        <article class="landing-feature-card">
+          <div class="feature-icon-box">📝</div>
+          <h3>اختبارات وواجبات ذكية</h3>
+          <p>
+            اختبارات تفاعلية مع عداد وقت إلكتروني وتصحيح تلقائي فوري،
+            بالإضافة إلى نظام تسليم التكليفات البرمجية مع متابعة ملاحظات وتقييم المحاضر.
+          </p>
+          <div class="level-badge">
+            <strong>أمان كامل:</strong> بيئة اختبار معزولة وخالية من المشتتات مع حفظ تلقائي للإجابات لتفادي انقطاع
+            الاتصال.
+          </div>
+          <div class="level-badge">
+            <strong>تقييم مستمر:</strong> كشف درجات فوري وملاحظات مخصصة لكل طالب على الحلول والمشاريع البرمجية.
+          </div>
+        </article>
+
+        <article class="landing-feature-card">
+          <div class="feature-icon-box">📊</div>
+          <h3>متابعة الحضور والتقدم</h3>
+          <p>
+            لوحة تحكم ذكية لكل طالب تعرض إحصائيات حضور المحاضرات، نسبة إنجاز الدورة،
+            ونتائج الاختبارات التراكمية بشكل لحظي وواضح.
+          </p>
+          <div class="level-badge">
+            <strong>معدل الحضور:</strong> متابعة نسبة الحضور والغياب مع تنبيهات عند اقتراب الحد الأدنى للغياب.
+          </div>
+          <div class="level-badge">
+            <strong>شهادة إتمام:</strong> يحصل الطلاب المجتازون لكافة الاختبارات والتكليفات على شهادات معتمدة.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT & SYLLABUS SECTION
+         ============================================================ -->
+    <section id="about" class="landing-section container" aria-label="عن الحزب والدورة">
+      <div class="landing-section-head">
+        <span class="mini-tag">عن الجهة المنظمة</span>
+        <h2>أمانة أول المحلة الكبرى</h2>
+        <p>تمكين الشباب وتنمية المهارات الرقمية لبناء كوادر مؤهلة للمستقبل.</p>
+      </div>
+
+      <div class="landing-about-grid">
+        <!-- Party Vision & Initiative Box -->
+        <div class="about-party-box">
+          <div>
+            <div class="box-top-header">
+              <div>
+                <span class="mini-tag">الرؤية والهدف</span>
+                <h3>🏛️ حزب مستقبل وطن</h3>
+              </div>
+              <span class="party-pill">أمانة أول المحلة الكبرى</span>
+            </div>
+
+            <p class="box-lead-text">
+              تأتي هذه المنصة التعليمية الرقمية استكمالاً لمبادرات حزب مستقبل وطن بأمانة أول المحلة الكبرى
+              لتمكين الشباب وتوفير فرص تدريبية مجانية ومتخصصة في تكنولوجيا المعلومات والبرمجة،
+              لبناء كوادر وطنية رائدة والمساهمة الفعالة في مسيرة التحول الرقمي لمصرنا الحبيبة.
+            </p>
+
+            <div class="party-features-grid">
+              <div class="party-feature-item">
+                <span class="feature-bullet">⭐</span>
+                <div>
+                  <strong>مبادرة شبابية مجانية</strong>
+                  <p>برعاية أمانة شباب أول المحلة</p>
+                </div>
+              </div>
+              <div class="party-feature-item">
+                <span class="feature-bullet">🎯</span>
+                <div>
+                  <strong>تأهيل لسوق العمل البرمجي</strong>
+                  <p>مهارات تقنية معاصرة ومطلوبة</p>
+                </div>
+              </div>
+              <div class="party-feature-item">
+                <span class="feature-bullet">💻</span>
+                <div>
+                  <strong>تطبيقات ومشاريع حقيقية</strong>
+                  <p>بناء معرض أعمال احترافي للطلاب</p>
+                </div>
+              </div>
+              <div class="party-feature-item">
+                <span class="feature-bullet">📜</span>
+                <div>
+                  <strong>شهادات معتمدة ومتابعة</strong>
+                  <p>تقييم دوري واختبارات قياس مستوى</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <a class="btn btn-secondary w-full" href="https://web.facebook.com/MostqbalwatanGharbia/about" target="_blank"
+              rel="noopener noreferrer">
+              <span>🌐 قراءة نبذة رسمية عن الحزب</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Course Syllabus Box -->
+        <div id="course" class="course-syllabus-box">
+          <div>
+            <div class="course-syllabus-top">
+              <div>
+                <span class="mini-tag">الدورة التعليمية المتخصصة</span>
+                <h3>🐍 كورس Python المتكامل</h3>
+              </div>
+              <span class="free-pill">مجاني بالكامل</span>
+            </div>
+
+            <p class="box-lead-text">
+              دورة برمجية شاملة ومصممة خصيصاً للمبتدئين الراغبين في دخول عالم تطوير البرمجيات
+              والأمن السيبراني، مع شروحات عملية وتطبيقات واقعية ومشاريع تخرج تضاف لسيرتك المهنية.
+            </p>
+
+            <div class="syllabus-items-grid">
+              <div class="syllabus-item"><span>✓</span><span>مقدمة في علوم الحاسب والبرمجة</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Variables & Data Types</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Control Flow & Conditionals</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Loops & Algorithms</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Functions & Modular Code</span></div>
+              <div class="syllabus-item"><span>✓</span><span>OOP & Classes Design</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Desktop GUI with Tkinter</span></div>
+              <div class="syllabus-item"><span>✓</span><span>Database Integration SQLite</span></div>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <a href="#login" class="btn btn-primary w-full"  >
+              <span>🔐 الدخول إلى منصة التعلم</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+         ============================================================ -->
+    <section id="contact" class="landing-section container" aria-label="التواصل والدعم">
+      <div class="landing-contact-box">
+        <div class="landing-section-head mb-4">
+          <span class="mini-tag">تواصل معنا</span>
+          <h2>للاستفسارات والدعم الفني</h2>
+          <p>
+            يسعدنا تواصلكم للإجابة على جميع الاستفسارات الخاصة بالتسجيل ومواعيد المحاضرات:
+            <br>
+            <strong style="color: var(--color-gold-light);">المحاسب / أيمن وليد - أمين شباب أول المحلة</strong>
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="#contactModal" class="phone-action-btn"   aria-label="خيارات التواصل">
+            <span>📞</span>
+            <span>رقم التواصل: 010XXXXXXXX</span>
+          </a>
+
+          <a class="btn btn-primary" href="https://www.facebook.com/share/1C4Mnb6GjP/" target="_blank"
+            rel="noopener noreferrer">
+            <span>🌐</span>
+            <span>الصفحة الرسمية على فيسبوك</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="landing-footer">
+    <div class="container">
+      <p class="footer-copyright">جميع الحقوق محفوظة © 2026 • حزب مستقبل وطن - أمانة أول المحلة الكبرى</p>
+
+      <div class="dev-team-container">
+        <div class="dev-team-title">
+          <span>💻</span>
+          <span>تصميم وتطوير المنصة</span>
+        </div>
+
+        <div class="dev-team-cards">
+          <div class="dev-card">
+            <div class="dev-info">
+              <span class="dev-role">Platform Founder & Lead Developer</span>
+              <strong class="dev-name">م / أحمد أبو راشد</strong>
+            </div>
+            <a href="#home" target="_blank" rel="noopener noreferrer" class="dev-wa-btn" aria-label="تواصل واتساب مع م / إبراهيم الششتاوي">
+              <span>💬</span>
+              <span>واتساب: 01020084862</span>
+            </a>
+          </div>
+
+          <div class="dev-card">
+            <div class="dev-info">
+              <span class="dev-role">Platform Developer</span>
+              <strong class="dev-name">م / إبراهيم الششتاوي </strong>
+            </div>
+            <a href="#home" target="_blank" rel="noopener noreferrer" class="dev-wa-btn" aria-label="تواصل واتساب مع م / أحمد أبو راشد">
+              <span>💬</span>
+              <span>واتساب: 01223070571</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LOGIN MODAL
+       ============================================================ -->
+  <div id="login" class="login-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="login-modal-card">
+      <a href="#home" class="login-modal-close"   aria-label="إغلاق نافذة تسجيل الدخول">
+        &times;
+      </a>
+
+      <div class="login-header">
+        <div class="login-avatar-icon">💻</div>
+        <h2 id="loginTitle">تسجيل الدخول</h2>
+        <p>منصة كورسات Python • حسابك التعليمي</p>
+      </div>
+
+      <!-- Alert for error messages -->
+      <div id="loginErrorMsg" class="login-error-alert d-none" role="alert"></div>
+
+      <form id="loginForm" action="#login">
+        <div class="login-form-group">
+          <label for="loginUsername">رقم الهاتف أو اسم المستخدم</label>
+          <div class="login-input-wrap">
+            <input id="loginUsername" name="username" type="text" placeholder="مثال: 01012345678"
+              autocomplete="username" required>
+          </div>
+        </div>
+
+        <div class="login-form-group">
+          <label for="loginPassword">كلمة المرور</label>
+          <div class="login-input-wrap">
+            <input id="loginPassword" name="password" type="password" placeholder="••••••••"
+              autocomplete="current-password" required>
+            
+          </div>
+        </div>
+
+        <div class="login-options-row">
+          <label class="login-remember">
+            <input id="rememberMe" type="checkbox" checked>
+            <span>تذكرني على هذا الجهاز</span>
+          </label>
+        </div>
+
+        <button id="submitLoginBtn" class="login-submit-btn" type="submit">
+          <span id="btnText">دخول إلى المنصة 🚀</span>
+          <span id="loader" class="spinner spinner-sm d-none"></span>
+        </button>
+
+        <p class="text-center text-muted text-xs mt-4">
+          <span id="noteText">ابدأ رحلتك التعليمية مع Python 🚀</span>
+        </p>
+      </form>
+    </div>
   </div>
-</header>
 
-<section class="hero" id="home">
-  <div class="skyline left"></div><div class="skyline right"></div>
-  <div class="wrap hero-in">
-    <h1>مستقبل وطن</h1>
-    <h2>منصة الكورسات</h2>
-    <p>بالعلم نبني مستقبل أفضل</p>
-    <span class="btn">ابدأ الآن</span>
+  <!-- ============================================================
+       CONTACT MODAL
+       ============================================================ -->
+  <div id="contactModal" class="contact-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="contact-modal-card">
+      <a href="#home" class="login-modal-close"   aria-label="إغلاق نافذة التواصل">
+        &times;
+      </a>
+
+      <div class="login-avatar-icon">📞</div>
+      <h3 id="contactTitle" class="text-xl font-bold mb-1">تواصل معنا</h3>
+      <p class="text-muted text-sm mb-4">اختر الطريقة الأنسب لك للتواصل مع أمانة الشباب:</p>
+
+      <div class="contact-modal-buttons">
+        <a href="tel:#" class="contact-modal-btn contact-call-btn">
+          <span>📞</span>
+          <span>اتصال هاتفي</span>
+        </a>
+
+        <a href="#home" target="_blank" rel="noopener noreferrer"
+          class="contact-modal-btn contact-whatsapp-btn">
+          <span>💬</span>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
   </div>
-</section>
 
-<section class="wrap cats">
-  <div class="cat"><i>文</i><b>لغات</b></div>
-  <div class="cat"><i>&#9000;</i><b>مهارات رقمية</b></div>
-  <div class="cat"><i>&#9881;</i><b>تكنولوجيا</b></div>
-  <div class="cat"><i>&#9733;</i><b>كورسات متنوعة</b></div>
-</section>
+  <!-- ============================================================
+       CLIENT SCRIPTS
+       ============================================================ -->
+  
 
-<section class="wrap" id="courses">
-  <h3 class="sec">أحدث الكورسات</h3>
-  <div class="grid">
-    <article class="card"><div class="thumb t1">EN</div><h4>اللغة الإنجليزية للمبتدئين</h4><p>٢٤ درس · ٨ ساعات</p><span class="tag">لغات</span></article>
-    <article class="card"><div class="thumb t2">PC</div><h4>أساسيات الحاسب الآلي</h4><p>١٨ درس · ٦ ساعات</p><span class="tag">مهارات رقمية</span></article>
-    <article class="card"><div class="thumb t3">&lt;/&gt;</div><h4>مقدمة في البرمجة</h4><p>٣٠ درس · ١٢ ساعة</p><span class="tag">تكنولوجيا</span></article>
-    <article class="card"><div class="thumb t4">★</div><h4>مهارات التواصل والعرض</h4><p>١٢ درس · ٤ ساعات</p><span class="tag">متنوعة</span></article>
-  </div>
-</section>
-
-<section class="wrap about" id="about">
-  <h3 class="sec">عن المنصة</h3>
-  <p>منصة تعليمية تقدم برامج تدريب وكورسات منظمة في مكان واحد، يمكن تصفحها ومتابعتها بسهولة من أي جهاز.</p>
-  <div class="stats"><div><b>+٤٠</b><span>كورس</span></div><div><b>+٥٠٠</b><span>متدرب</span></div><div><b>٤</b><span>مجالات</span></div></div>
-</section>
-
-<footer id="contact">
-  <div class="wrap">Mostakbal Watan Courses · Design-only demo, built by Ahmed Abo Rashed</div>
-</footer>
+  <!-- Application Bootstrap & Authentication Wiring -->
+  
 </body>
+
 </html>
